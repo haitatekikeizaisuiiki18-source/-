@@ -1,0 +1,10 @@
+streamlit==1.31.0
+pandas==2.1.4
+numpy==1.26.3
+beautifulsoup4==4.12.3
+requests==2.31.0
+plotly==5.18.0
+yfinance==0.2.35
+lxml==5.1.0
+sqlalchemy==2.0.25
+python-dateutil==2.8.2
